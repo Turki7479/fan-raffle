@@ -1,0 +1,12 @@
+{
+  "name": "fan-raffle",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "googleapis": "^130.0.0"
+  }
+}
