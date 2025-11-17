@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>سحب جوائز المشجعين - نادي الخلود</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="top-banner">هذا معاينة تطويرية — انشر تطبيقك للوصول الآمن</header>
+
+  <main class="container">
+    <h1 class="hero">فز بجوائز حصرية للمشجعين!</h1>
+    <p class="subtitle">ادخل السحب لفرصة الفوز بمشتريات النادي الرسمية</p>
+    <p class="stats">👥 انضم <span id="count">--</span> مشجع/ة بالفعل</p>
+
+    <section class="prizes">
+      <div class="card">
+        <img src="https://via.placeholder.com/160x140?text=Scarf" alt="وشاح">
+        <h3>وشاح</h3>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/120x120?text=Pin" alt="دبوس">
+        <h3>دبوس</h3>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/160x140?text=T-shirt" alt="قميص">
+        <h3>قميص</h3>
+      </div>
+    </section>
+
+    <form id="raffleForm" class="raffle-form" autocomplete="off">
+      <h2>ادخل السحب</h2>
+      <p class="muted">أدخل رقم جوال واحد لكل مشترك</p>
+
+      <label for="phone" class="sr-only">هاتف جوال</label>
+      <input id="phone" name="phone" type="tel" placeholder="0551234567" required>
+
+      <button id="submitBtn" type="submit">ابدأ السحب</button>
+
+      <p class="terms">بإدخالك توافق على <a href="#" target="_blank">الشروط والأحكام</a></p>
+      <p id="message" class="message" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>

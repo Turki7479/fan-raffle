@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f9f9fb;
+  text-align: center;
+}
+
+.top-banner {
+  background: #1b3c71;
+  color: white;
+  padding: 10px;
+  font-size: 14px;
+}
+
+.container {
+  padding: 40px 20px;
+}
+
+h1 {
+  font-size: 42px;
+  font-weight: 900;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #6d4b50;
+  margin-top: 5px;
+}
+
+.stats {
+  color: #555;
+  margin-top: 10px;
+}
+
+.prizes {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin: 40px 0;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  width: 160px;
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.card h3 {
+  margin-top: 12px;
+  font-weight: 600;
+  color: #333;
+}
+
+.raffle-form {
+  background: white;
+  padding: 30px;
+  width: 340px;
+  margin: auto;
+  border-radius: 18px;
+  box-shadow: 0px 3px 10px rgba(0,0,0,0.09);
+}
+
+.raffle-form input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  border: 1px solid #bbb;
+}
+
+.raffle-form button {
+  width: 100%;
+  padding: 14px;
+  background: #c56a7a;
+  color: white;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.raffle-form button:hover {
+  opacity: 0.85;
+}
+
+.terms {
+  font-size: 12px;
+  color: #777;
+  margin-top: 10px;
+}
